@@ -1,5 +1,5 @@
-github.com/FasterEdge/MqttBrokerCore v1.0.20261116 h1:QH5X9DAOuV6+GrvVtQ/5VlwjIMnoB8mCX9j8nJSRREE=
-github.com/FasterEdge/MqttBrokerCore v1.0.20261116/go.mod h1:6OUx13U9FVfmjG9mo+1mf1XHufCRMyLTYvNIBbp0Ze4=
+github.com/FasterEdge/MqttBrokerCore v1.0.20261123 h1:yePWfjjNgQBn8LnhYJMMG6s0VudPdi+QN2g1/3OFpeI=
+github.com/FasterEdge/MqttBrokerCore v1.0.20261123/go.mod h1:6OUx13U9FVfmjG9mo+1mf1XHufCRMyLTYvNIBbp0Ze4=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
 golang.org/x/net v0.62.0 h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=
